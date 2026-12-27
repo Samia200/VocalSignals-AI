@@ -24,7 +24,3 @@ The program generates reproducible synthetic recordings, writes them to `data/ra
 ## Security
 
 Do not commit credentials, environment files, private keys, or real/personal biomedical recordings. See [SECURITY.md](SECURITY.md) for the dependency audit status and reporting guidance.
-
-## License
-
-No license has been selected. Public visibility on GitHub does not grant permission to reuse or redistribute this project; add a license only after the owner chooses one.
